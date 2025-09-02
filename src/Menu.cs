@@ -10,10 +10,7 @@ namespace Ucu.Poo.Restaurant
     {
         private List<Dish> dishes = new List<Dish>();
 
-        public Menu(List<Dish> dishes)
-        {
-            this.dishes = dishes;
-        }
+        
 
         public void AddDish(Dish dish) // Añadir plato
         {
@@ -28,11 +25,12 @@ namespace Ucu.Poo.Restaurant
         {
             foreach (Dish dish in dishes)
             {
-                if (dish.name == name)
+                if (dish.Name == name)
                 {
                     return dish;
                 }
             }
+            return null;
         }
     }
 }

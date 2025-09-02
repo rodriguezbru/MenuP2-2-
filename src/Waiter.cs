@@ -7,12 +7,12 @@ namespace Ucu.Poo.Restaurant
     /// </summary>
     public class Waiter
     {
-        private string name;
+        public string Name { get; }
         private List<Table> assignedTables = new List<Table>();
         
         public Waiter(string name)
         {
-            this.name = name;
+            this.Name = name;
         }
 
         public void AssignTable(Table table)
